@@ -251,3 +251,7 @@ Children:
         - Name: Severity
           Type: PropertyType
           DataType: UInt16
+    - Name: Opacity
+      Type: BaseVariableType
+      DataType: Float
+      ModellingRule: Optional
